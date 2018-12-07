@@ -149,6 +149,14 @@ def center_crop(images): ## Used during evaluation
     return images
 ```
 
+### Sample Augmentation results
+![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_0.png)![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_0_aug.png) ![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_1.png)![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_1_aug.png)
+
+
+![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_2.png)![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_2_aug.png) ![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_3.png)![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_3_aug.png)
+
+![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_4.png)![](https://github.com/ahmdtaha/fgvr/blob/master/imgs/p_4_aug.png)
+
 
 ### Credits
 
